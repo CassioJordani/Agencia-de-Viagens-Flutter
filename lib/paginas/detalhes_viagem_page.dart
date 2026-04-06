@@ -9,7 +9,7 @@ class DetalhesViagemPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text(viagem.destino)),
-      body: SingleChildScrollView( // Para evitar erro de overflow se o texto for longo
+      body: SingleChildScrollView(
         child: Column(
           children: [
             Image.network(viagem.urlImagem, fit: BoxFit.cover),
